@@ -14,7 +14,7 @@
   "latest": {
     "month": "2026-10",
     "status": "insufficient_sample",
-    "transaction_count": 1,
+    "transaction_count": 2,
     "source_count": 1,
     "median_unit_price": null,
     "median_total_price": null,
@@ -25,12 +25,12 @@
   },
   "observation": {
     "month": "2026-10",
-    "transaction_count": 1,
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 12987,
-    "median_total_price": 530000,
+    "median_unit_price": 14170,
+    "median_total_price": 940000,
     "min_unit_price": 12987,
-    "max_unit_price": 12987
+    "max_unit_price": 15353
   },
   "series": [
     {
@@ -312,7 +312,7 @@
     {
       "month": "2026-10",
       "status": "insufficient_sample",
-      "transaction_count": 1,
+      "transaction_count": 2,
       "source_count": 1,
       "median_unit_price": null,
       "median_total_price": null,
@@ -333,7 +333,7 @@
       ],
       "counts": [
         11,
-        5,
+        6,
         4,
         2,
         1
@@ -349,7 +349,7 @@
       ],
       "counts": [
         14,
-        9,
+        10,
         0,
         0,
         0
@@ -358,10 +358,20 @@
   },
   "transactions": [
     {
+      "deal_date": "2026-10-31",
+      "layout": "2-2-1-1",
+      "area_sqm": 87.93,
+      "floor": "23/31",
+      "building_type": "大高层",
+      "total_price_yuan": 1350000,
+      "unit_price_yuan": 15353
+    },
+    {
       "deal_date": "2026-10-13",
       "layout": "1-0-1-1",
       "area_sqm": 40.81,
       "floor": "19/30",
+      "building_type": "大高层",
       "total_price_yuan": 530000,
       "unit_price_yuan": 12987
     },
@@ -370,6 +380,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 65.85,
       "floor": "14/30",
+      "building_type": "大高层",
       "total_price_yuan": 866000,
       "unit_price_yuan": 13145
     },
@@ -378,6 +389,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 105.94,
       "floor": "18/29",
+      "building_type": "大高层",
       "total_price_yuan": 1000000,
       "unit_price_yuan": 9439
     },
@@ -386,6 +398,7 @@
       "layout": "1-0-1-1",
       "area_sqm": 40.81,
       "floor": "7/30",
+      "building_type": "大高层",
       "total_price_yuan": 476000,
       "unit_price_yuan": 11664
     },
@@ -394,6 +407,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 89.33,
       "floor": "10/31",
+      "building_type": "大高层",
       "total_price_yuan": 200000,
       "unit_price_yuan": 2239
     },
@@ -402,6 +416,7 @@
       "layout": "1-0-1-1",
       "area_sqm": 40.81,
       "floor": "10/30",
+      "building_type": "大高层",
       "total_price_yuan": 507000,
       "unit_price_yuan": 12423
     },
@@ -410,6 +425,7 @@
       "layout": "1-0-1-1",
       "area_sqm": 40.81,
       "floor": "房 16/30",
+      "building_type": "unknown",
       "total_price_yuan": 530000,
       "unit_price_yuan": 12987
     },
@@ -418,6 +434,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 40.81,
       "floor": "4/30",
+      "building_type": "大高层",
       "total_price_yuan": 477000,
       "unit_price_yuan": 11688
     },
@@ -426,6 +443,7 @@
       "layout": "1-0-1-1",
       "area_sqm": 57.45,
       "floor": "28/30",
+      "building_type": "大高层",
       "total_price_yuan": 630000,
       "unit_price_yuan": 10966
     },
@@ -434,6 +452,7 @@
       "layout": "1-0-1-1",
       "area_sqm": 40.81,
       "floor": "5/30",
+      "building_type": "大高层",
       "total_price_yuan": 530000,
       "unit_price_yuan": 12987
     },
@@ -442,6 +461,7 @@
       "layout": "2-2-1-1",
       "area_sqm": 114.18,
       "floor": "12/29",
+      "building_type": "大高层",
       "total_price_yuan": 1243000,
       "unit_price_yuan": 10886
     },
@@ -450,6 +470,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 53.48,
       "floor": "7/30",
+      "building_type": "大高层",
       "total_price_yuan": 590000,
       "unit_price_yuan": 11032
     },
@@ -458,6 +479,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 203.99,
       "floor": "1/30",
+      "building_type": "大高层",
       "total_price_yuan": 1725000,
       "unit_price_yuan": 8456
     },
@@ -466,6 +488,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 100.69,
       "floor": "22/29",
+      "building_type": "大高层",
       "total_price_yuan": 1378000,
       "unit_price_yuan": 13686
     },
@@ -474,6 +497,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 45.09,
       "floor": "17/30",
+      "building_type": "大高层",
       "total_price_yuan": 520000,
       "unit_price_yuan": 11532
     },
@@ -482,6 +506,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 45.09,
       "floor": "8/30",
+      "building_type": "大高层",
       "total_price_yuan": 530000,
       "unit_price_yuan": 11754
     },
@@ -490,6 +515,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 65.85,
       "floor": "24/30",
+      "building_type": "大高层",
       "total_price_yuan": 820000,
       "unit_price_yuan": 12453
     },
@@ -498,6 +524,7 @@
       "layout": "3-2-1-2",
       "area_sqm": 125.02,
       "floor": "5/31",
+      "building_type": "大高层",
       "total_price_yuan": 1890000,
       "unit_price_yuan": 15118
     },
@@ -506,6 +533,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 87.59,
       "floor": "30/31",
+      "building_type": "大高层",
       "total_price_yuan": 1470000,
       "unit_price_yuan": 16783
     },
@@ -514,6 +542,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 53.48,
       "floor": "22/30",
+      "building_type": "大高层",
       "total_price_yuan": 600000,
       "unit_price_yuan": 11219
     },
@@ -522,6 +551,7 @@
       "layout": "3-1-1-1",
       "area_sqm": 127.38,
       "floor": "12/31",
+      "building_type": "大高层",
       "total_price_yuan": 1960000,
       "unit_price_yuan": 15387
     },
@@ -530,6 +560,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 86.37,
       "floor": "15/31",
+      "building_type": "大高层",
       "total_price_yuan": 1378000,
       "unit_price_yuan": 15955
     },
@@ -538,6 +569,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 105.94,
       "floor": "20/29",
+      "building_type": "大高层",
       "total_price_yuan": 1290000,
       "unit_price_yuan": 12177
     }

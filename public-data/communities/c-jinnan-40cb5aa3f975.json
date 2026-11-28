@@ -362,6 +362,7 @@
       "layout": "2-1-1-1",
       "area_sqm": 109.87,
       "floor": "15/24",
+      "building_type": "大高层",
       "total_price_yuan": 685000,
       "unit_price_yuan": 6235
     },
@@ -370,6 +371,7 @@
       "layout": "",
       "area_sqm": 110.63,
       "floor": "1/18",
+      "building_type": "小高层",
       "total_price_yuan": 582000,
       "unit_price_yuan": 5261
     },
@@ -378,6 +380,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 66.31,
       "floor": "",
+      "building_type": "unknown",
       "total_price_yuan": 350000,
       "unit_price_yuan": 5278
     },
@@ -386,6 +389,7 @@
       "layout": "1-1-1-1",
       "area_sqm": 63.74,
       "floor": "20/26",
+      "building_type": "大高层",
       "total_price_yuan": 340000,
       "unit_price_yuan": 5334
     }
