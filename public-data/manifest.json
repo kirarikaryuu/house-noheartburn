@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "kind": "manifest",
-  "as_of": "2026-10",
-  "published_at": "2026-11-28T12:34:01.282137+00:00",
-  "snapshot_id": "f219185332167323",
-  "content_sha256": "f219185332167323dbcefe0b88445c75e020e0e1848a50fcb94fa41a567424b8",
+  "as_of": "2026-11",
+  "published_at": "2026-11-28T13:32:53.083780+00:00",
+  "snapshot_id": "20d6882794c9ccad",
+  "content_sha256": "20d6882794c9ccad03bbc91013a755ea6942a983da2b97119420bb499fc12d57",
   "scope": {
     "districts": [
       "和平区",
@@ -23,12 +23,12 @@
     "data_nature": "agent_published_transactions_aggregate"
   },
   "summary": {
-    "as_of": "2026-10",
-    "published_at": "2026-11-28T12:34:01.282137+00:00",
-    "transaction_count": 36212,
-    "community_count": 4180,
-    "published_community_count": 456,
-    "district_count": 10,
-    "file_count": 4194
+    "as_of": "2026-11",
+    "published_at": "2026-11-28T13:32:53.083780+00:00",
+    "transaction_count": 37200,
+    "community_count": 4208,
+    "published_community_count": 345,
+    "district_count": 9,
+    "file_count": 4222
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "nankai-836062b881de",
     "slug": "c-nankai-836062b881de",
@@ -12,7 +12,7 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-09",
+    "month": "2026-11",
     "status": "insufficient_sample",
     "transaction_count": 1,
     "source_count": 1,
@@ -24,27 +24,15 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-09",
+    "month": "2026-11",
     "transaction_count": 1,
     "source_count": 1,
-    "median_unit_price": 1588,
-    "median_total_price": 200000,
-    "min_unit_price": 1588,
-    "max_unit_price": 1588
+    "median_unit_price": 51234,
+    "median_total_price": 6060000,
+    "min_unit_price": 51234,
+    "max_unit_price": 51234
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 1,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -334,7 +334,7 @@
       "counts": [
         0,
         0,
-        1,
+        2,
         4,
         1
       ]
@@ -352,11 +352,20 @@
         0,
         0,
         1,
-        4
+        5
       ]
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-02",
+      "layout": "3-1-1-2",
+      "area_sqm": 118.28,
+      "floor": "7/8",
+      "building_type": "洋房",
+      "total_price_yuan": 6060000,
+      "unit_price_yuan": 51234
+    },
     {
       "deal_date": "2026-09-18",
       "layout": "3-2-1-2",

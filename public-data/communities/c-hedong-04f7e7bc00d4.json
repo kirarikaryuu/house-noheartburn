@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "hedong-04f7e7bc00d4",
     "slug": "c-hedong-04f7e7bc00d4",
@@ -12,39 +12,27 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
-    "status": "published",
-    "transaction_count": 3,
+    "month": "2026-11",
+    "status": "insufficient_sample",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 14475,
-    "median_total_price": 885000,
-    "p25_unit_price": 14044,
-    "p75_unit_price": 15292,
+    "median_unit_price": null,
+    "median_total_price": null,
+    "p25_unit_price": null,
+    "p75_unit_price": null,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
-    "transaction_count": 3,
+    "month": "2026-11",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 14475,
-    "median_total_price": 885000,
-    "min_unit_price": 13612,
-    "max_unit_price": 16110
+    "median_unit_price": 15881,
+    "median_total_price": 1095000,
+    "min_unit_price": 14279,
+    "max_unit_price": 17483
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": 15292,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -333,7 +333,7 @@
       ],
       "counts": [
         3,
-        5,
+        7,
         0,
         0,
         0
@@ -348,8 +348,8 @@
         "≥500万"
       ],
       "counts": [
-        4,
-        4,
+        5,
+        5,
         0,
         0,
         0
@@ -357,6 +357,24 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-03",
+      "layout": "1-1-111",
+      "area_sqm": 65.13,
+      "floor": "30/32",
+      "building_type": "大高层",
+      "total_price_yuan": 930000,
+      "unit_price_yuan": 14279
+    },
+    {
+      "deal_date": "2026-11-02",
+      "layout": "2-1-1-1",
+      "area_sqm": 72.07,
+      "floor": "10/16",
+      "building_type": "小高层",
+      "total_price_yuan": 1260000,
+      "unit_price_yuan": 17483
+    },
     {
       "deal_date": "2026-10-27",
       "layout": "2-1-1-1",

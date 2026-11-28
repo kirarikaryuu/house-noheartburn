@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "nankai-72114ff08df9",
     "slug": "c-nankai-72114ff08df9",
@@ -33,18 +33,6 @@
     "max_unit_price": 13280
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -318,6 +306,18 @@
       "median_total_price": 448000,
       "p25_unit_price": 10670,
       "p75_unit_price": 13126,
+      "mom_pct": null,
+      "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "no_data",
+      "transaction_count": 0,
+      "source_count": 0,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
     }

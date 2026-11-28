@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "district",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "district": {
     "code": "120112",
     "name": "津南区",
@@ -9,30 +9,18 @@
     "group": "环城四区"
   },
   "latest": {
-    "month": "2026-10",
-    "status": "published",
-    "transaction_count": 313,
+    "month": "2026-11",
+    "status": "insufficient_sample",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 7364,
-    "median_total_price": 660000,
-    "p25_unit_price": 5298,
-    "p75_unit_price": 9788,
-    "mom_pct": 1.2,
+    "median_unit_price": null,
+    "median_total_price": null,
+    "p25_unit_price": null,
+    "p75_unit_price": null,
+    "mom_pct": null,
     "yoy_pct": null
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -308,6 +296,18 @@
       "p75_unit_price": 9788,
       "mom_pct": 1.2,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "submarkets": [
@@ -326,18 +326,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -613,6 +601,18 @@
           "p75_unit_price": 14588,
           "mom_pct": 4.4,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -631,18 +631,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -918,6 +906,18 @@
           "p75_unit_price": 11794,
           "mom_pct": null,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -936,18 +936,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -1223,6 +1211,18 @@
           "p75_unit_price": 10990,
           "mom_pct": null,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -1241,18 +1241,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -1528,6 +1516,18 @@
           "p75_unit_price": 13260,
           "mom_pct": null,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "insufficient_sample",
+          "transaction_count": 2,
+          "source_count": 1,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -1546,18 +1546,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -1833,6 +1821,18 @@
           "p75_unit_price": 9788,
           "mom_pct": -2.2,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -1851,18 +1851,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -2138,6 +2126,18 @@
           "p75_unit_price": 9590,
           "mom_pct": 6.2,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -2156,18 +2156,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -2443,6 +2431,18 @@
           "p75_unit_price": 8140,
           "mom_pct": -15.7,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -2461,18 +2461,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -2748,6 +2736,18 @@
           "p75_unit_price": 6645,
           "mom_pct": null,
           "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
         }
       ]
     },
@@ -2766,18 +2766,6 @@
         "yoy_pct": null
       },
       "series": [
-        {
-          "month": "2024-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
         {
           "month": "2024-12",
           "status": "no_data",
@@ -3052,6 +3040,18 @@
           "p25_unit_price": 3738,
           "p75_unit_price": 6059,
           "mom_pct": -45.6,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
           "yoy_pct": null
         }
       ]
@@ -3420,6 +3420,34 @@
         "median_total_price": 1450000,
         "min_unit_price": 17260,
         "max_unit_price": 17260
+      }
+    },
+    {
+      "id": "jinnan-b158513ee5cc",
+      "slug": "c-jinnan-b158513ee5cc",
+      "name": "东方和府",
+      "submarket": "万新街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 17251,
+        "median_total_price": 1230000,
+        "min_unit_price": 17251,
+        "max_unit_price": 17251
       }
     },
     {
@@ -7091,6 +7119,34 @@
       }
     },
     {
+      "id": "jinnan-d7d345851682",
+      "slug": "c-jinnan-d7d345851682",
+      "name": "程和家园",
+      "submarket": "万新街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 7408,
+        "median_total_price": 900000,
+        "min_unit_price": 7408,
+        "max_unit_price": 7408
+      }
+    },
+    {
       "id": "jinnan-8523f6959aac",
       "slug": "c-jinnan-8523f6959aac",
       "name": "仁永名居品",
@@ -8880,34 +8936,6 @@
         "median_total_price": 575500,
         "min_unit_price": 5710,
         "max_unit_price": 6046
-      }
-    },
-    {
-      "id": "jinnan-d7d345851682",
-      "slug": "c-jinnan-d7d345851682",
-      "name": "程和家园",
-      "submarket": "万新街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 5873,
-        "median_total_price": 364000,
-        "min_unit_price": 5298,
-        "max_unit_price": 6448
       }
     },
     {
@@ -12618,9 +12646,9 @@
       ],
       "counts": [
         259,
-        1313,
+        1314,
         1376,
-        445,
+        446,
         228
       ]
     },
@@ -12633,8 +12661,8 @@
         "≥500万"
       ],
       "counts": [
-        2617,
-        892,
+        2618,
+        893,
         92,
         15,
         5

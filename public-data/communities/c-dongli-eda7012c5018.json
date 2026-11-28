@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "dongli-eda7012c5018",
     "slug": "c-dongli-eda7012c5018",
@@ -12,39 +12,27 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
-    "status": "insufficient_sample",
-    "transaction_count": 1,
+    "month": "2026-11",
+    "status": "published",
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": null,
-    "median_total_price": null,
-    "p25_unit_price": null,
-    "p75_unit_price": null,
+    "median_unit_price": 1888,
+    "median_total_price": 150000,
+    "p25_unit_price": 1772,
+    "p75_unit_price": 2350,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
-    "transaction_count": 1,
+    "month": "2026-11",
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": 1746,
-    "median_total_price": 100000,
-    "min_unit_price": 1746,
-    "max_unit_price": 1746
+    "median_unit_price": 1888,
+    "median_total_price": 150000,
+    "min_unit_price": 1656,
+    "max_unit_price": 2813
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 3,
+      "source_count": 1,
+      "median_unit_price": 1888,
+      "median_total_price": 150000,
+      "p25_unit_price": 1772,
+      "p75_unit_price": 2350,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -333,8 +333,8 @@
       ],
       "counts": [
         1,
-        1,
-        2,
+        3,
+        3,
         0,
         0
       ]
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        4,
+        7,
         0,
         0,
         0,
@@ -357,6 +357,33 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-03",
+      "layout": "1-1-1-1",
+      "area_sqm": 79.43,
+      "floor": "9/11",
+      "building_type": "洋房",
+      "total_price_yuan": 150000,
+      "unit_price_yuan": 1888
+    },
+    {
+      "deal_date": "2026-11-03",
+      "layout": "1-1-1-1",
+      "area_sqm": 84.52,
+      "floor": "9/11",
+      "building_type": "洋房",
+      "total_price_yuan": 140000,
+      "unit_price_yuan": 1656
+    },
+    {
+      "deal_date": "2026-11-01",
+      "layout": "1-1-1-1",
+      "area_sqm": 112.0,
+      "floor": "5/11",
+      "building_type": "洋房",
+      "total_price_yuan": 315000,
+      "unit_price_yuan": 2813
+    },
     {
       "deal_date": "2026-10-02",
       "layout": "1-1-1-1",

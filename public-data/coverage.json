@@ -1,11 +1,10 @@
 {
   "schema_version": 1,
   "kind": "coverage",
-  "as_of": "2026-10",
-  "from": "2024-11",
-  "to": "2026-10",
+  "as_of": "2026-11",
+  "from": "2024-12",
+  "to": "2026-11",
   "months": [
-    "2024-11",
     "2024-12",
     "2025-01",
     "2025-02",
@@ -28,16 +27,10 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "cells": [
-    {
-      "district_code": "120101",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
-    },
     {
       "district_code": "120101",
       "month": "2024-12",
@@ -200,11 +193,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120102",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120101",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 55,
+      "source_count": 1
     },
     {
       "district_code": "120102",
@@ -368,11 +361,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120103",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120102",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 120,
+      "source_count": 1
     },
     {
       "district_code": "120103",
@@ -536,11 +529,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120104",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120103",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 187,
+      "source_count": 1
     },
     {
       "district_code": "120104",
@@ -704,11 +697,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120105",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120104",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 145,
+      "source_count": 1
     },
     {
       "district_code": "120105",
@@ -872,11 +865,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120106",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120105",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 118,
+      "source_count": 1
     },
     {
       "district_code": "120106",
@@ -1040,11 +1033,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120110",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120106",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 101,
+      "source_count": 1
     },
     {
       "district_code": "120110",
@@ -1208,11 +1201,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120111",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120110",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 111,
+      "source_count": 1
     },
     {
       "district_code": "120111",
@@ -1376,11 +1369,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120112",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120111",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 54,
+      "source_count": 1
     },
     {
       "district_code": "120112",
@@ -1544,11 +1537,11 @@
       "source_count": 1
     },
     {
-      "district_code": "120113",
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0
+      "district_code": "120112",
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1
     },
     {
       "district_code": "120113",
@@ -1709,6 +1702,13 @@
       "month": "2026-10",
       "status": "published",
       "transaction_count": 119,
+      "source_count": 1
+    },
+    {
+      "district_code": "120113",
+      "month": "2026-11",
+      "status": "published",
+      "transaction_count": 95,
       "source_count": 1
     }
   ]

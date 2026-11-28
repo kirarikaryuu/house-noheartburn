@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "nankai-8c6bb6420b59",
     "slug": "c-nankai-8c6bb6420b59",
@@ -12,9 +12,9 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
+    "month": "2026-11",
     "status": "insufficient_sample",
-    "transaction_count": 1,
+    "transaction_count": 2,
     "source_count": 1,
     "median_unit_price": null,
     "median_total_price": null,
@@ -24,27 +24,15 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
-    "transaction_count": 1,
+    "month": "2026-11",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 19410,
-    "median_total_price": 1775000,
-    "min_unit_price": 19410,
-    "max_unit_price": 19410
+    "median_unit_price": 20062,
+    "median_total_price": 1890000,
+    "min_unit_price": 19027,
+    "max_unit_price": 21098
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -334,7 +334,7 @@
       "counts": [
         0,
         1,
-        5,
+        7,
         0,
         1
       ]
@@ -349,14 +349,32 @@
       ],
       "counts": [
         0,
-        5,
-        1,
+        6,
+        2,
         1,
         0
       ]
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-03",
+      "layout": "2-1-1-1",
+      "area_sqm": 91.45,
+      "floor": "2/27",
+      "building_type": "大高层",
+      "total_price_yuan": 1740000,
+      "unit_price_yuan": 19027
+    },
+    {
+      "deal_date": "2026-11-01",
+      "layout": "2-2-1-1",
+      "area_sqm": 96.69,
+      "floor": "18/28",
+      "building_type": "大高层",
+      "total_price_yuan": 2040000,
+      "unit_price_yuan": 21098
+    },
     {
       "deal_date": "2026-10-07",
       "layout": "2-2-1-1",

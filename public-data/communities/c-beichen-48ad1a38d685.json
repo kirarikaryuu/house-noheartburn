@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "beichen-48ad1a38d685",
     "slug": "c-beichen-48ad1a38d685",
@@ -12,7 +12,7 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-09",
+    "month": "2026-11",
     "status": "insufficient_sample",
     "transaction_count": 2,
     "source_count": 1,
@@ -24,27 +24,15 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-09",
+    "month": "2026-11",
     "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 6892,
-    "median_total_price": 542500,
-    "min_unit_price": 6890,
-    "max_unit_price": 6895
+    "median_unit_price": 6692,
+    "median_total_price": 461000,
+    "min_unit_price": 6143,
+    "max_unit_price": 7241
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -332,8 +332,8 @@
         "≥144㎡"
       ],
       "counts": [
-        1,
-        5,
+        2,
+        6,
         0,
         0,
         0
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        6,
+        8,
         0,
         0,
         0,
@@ -357,6 +357,24 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-07",
+      "layout": "2-1-1-1",
+      "area_sqm": 79.0,
+      "floor": "22/30",
+      "building_type": "大高层",
+      "total_price_yuan": 572000,
+      "unit_price_yuan": 7241
+    },
+    {
+      "deal_date": "2026-11-01",
+      "layout": "1-1-1-1",
+      "area_sqm": 56.98,
+      "floor": "31/32",
+      "building_type": "大高层",
+      "total_price_yuan": 350000,
+      "unit_price_yuan": 6143
+    },
     {
       "deal_date": "2026-09-29",
       "layout": "2-1-1-1",

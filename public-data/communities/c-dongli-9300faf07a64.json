@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "community",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "community": {
     "id": "dongli-9300faf07a64",
     "slug": "c-dongli-9300faf07a64",
@@ -12,9 +12,9 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
+    "month": "2026-11",
     "status": "insufficient_sample",
-    "transaction_count": 1,
+    "transaction_count": 2,
     "source_count": 1,
     "median_unit_price": null,
     "median_total_price": null,
@@ -24,27 +24,15 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
-    "transaction_count": 1,
+    "month": "2026-11",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 7200,
-    "median_total_price": 1550000,
-    "min_unit_price": 7200,
-    "max_unit_price": 7200
+    "median_unit_price": 7509,
+    "median_total_price": 1455000,
+    "min_unit_price": 7501,
+    "max_unit_price": 7517
   },
   "series": [
-    {
-      "month": "2024-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
-      "yoy_pct": null
-    },
     {
       "month": "2024-12",
       "status": "no_data",
@@ -320,6 +308,18 @@
       "p75_unit_price": null,
       "mom_pct": null,
       "yoy_pct": null
+    },
+    {
+      "month": "2026-11",
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
+      "median_unit_price": null,
+      "median_total_price": null,
+      "p25_unit_price": null,
+      "p75_unit_price": null,
+      "mom_pct": null,
+      "yoy_pct": null
     }
   ],
   "distribution": {
@@ -336,7 +336,7 @@
         0,
         1,
         2,
-        6
+        8
       ]
     },
     "total_price": {
@@ -349,7 +349,7 @@
       ],
       "counts": [
         1,
-        8,
+        10,
         0,
         0,
         0
@@ -357,6 +357,24 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-03",
+      "layout": "4-2-1-2",
+      "area_sqm": 214.64,
+      "floor": "5/17",
+      "building_type": "小高层",
+      "total_price_yuan": 1610000,
+      "unit_price_yuan": 7501
+    },
+    {
+      "deal_date": "2026-11-03",
+      "layout": "3-2-1-2",
+      "area_sqm": 172.94,
+      "floor": "9/11",
+      "building_type": "洋房",
+      "total_price_yuan": 1300000,
+      "unit_price_yuan": 7517
+    },
     {
       "deal_date": "2026-10-25",
       "layout": "4-2-1-2",
