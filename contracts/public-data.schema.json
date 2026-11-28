@@ -122,6 +122,7 @@
         "layout",
         "area_sqm",
         "floor",
+        "building_type",
         "total_price_yuan",
         "unit_price_yuan"
       ],
@@ -130,6 +131,7 @@
         "layout": { "type": "string" },
         "area_sqm": { "type": "number", "exclusiveMinimum": 0 },
         "floor": { "type": "string" },
+        "building_type": { "type": "string", "enum": ["洋房", "小高层", "大高层", "unknown"] },
         "total_price_yuan": { "type": "integer", "minimum": 1 },
         "unit_price_yuan": { "type": "integer", "minimum": 1 }
       }
