@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { TablePagination } from "@/components/table-pagination";
 import type { PublicTransaction } from "@/lib/types";
 import { formatInteger, formatUnitPrice, formatWan } from "@/lib/format";
@@ -13,10 +13,18 @@ export function CommunityTransactionTable({
   transactions: PublicTransaction[];
 }) {
   const [page, setPage] = useState(1);
+  const [buildingType, setBuildingType] = useState<"all" | "洋房" | "小高层" | "大高层" | "unknown">("all");
   const tableTopRef = useRef<HTMLDivElement>(null);
-  const pageCount = Math.max(1, Math.ceil(transactions.length / PAGE_SIZE));
+  const filteredTransactions = useMemo(
+    () => buildingType === "all"
+      ? transactions
+      : transactions.filter((transaction) => transaction.building_type === buildingType),
+    [buildingType, transactions],
+  );
+  useEffect(() => setPage(1), [buildingType]);
+  const pageCount = Math.max(1, Math.ceil(filteredTransactions.length / PAGE_SIZE));
   const currentPage = Math.min(page, pageCount);
-  const pageRows = transactions.slice(
+  const pageRows = filteredTransactions.slice(
     (currentPage - 1) * PAGE_SIZE,
     currentPage * PAGE_SIZE,
   );
@@ -30,9 +38,25 @@ export function CommunityTransactionTable({
 
   return (
     <div>
-      <p className="mb-3 text-[10px] text-muted">
-        共 {formatInteger(transactions.length)} 笔去重成交，按成交日期从近到远排列。
-      </p>
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+        <p className="text-[10px] text-muted">
+          共 {formatInteger(filteredTransactions.length)} 笔去重成交，按成交日期从近到远排列。
+        </p>
+        <label className="flex items-center gap-2 text-[10px] text-muted">
+          <span>楼型</span>
+          <select
+            value={buildingType}
+            onChange={(event) => setBuildingType(event.target.value as typeof buildingType)}
+            className="border border-line bg-surface px-2 py-1 text-[11px] text-ink outline-none focus:border-teal"
+          >
+            <option value="all">全部</option>
+            <option value="洋房">洋房</option>
+            <option value="小高层">小高层</option>
+            <option value="大高层">大高层</option>
+            <option value="unknown">未知</option>
+          </select>
+        </label>
+      </div>
       <div ref={tableTopRef} className="scroll-mt-24 overflow-x-auto">
         <table className="data-table w-full min-w-[760px] table-fixed">
           <colgroup>
@@ -88,7 +112,7 @@ export function CommunityTransactionTable({
       <TablePagination
         page={currentPage}
         pageCount={pageCount}
-        total={transactions.length}
+        total={filteredTransactions.length}
         pageSize={PAGE_SIZE}
         onPageChange={changePage}
         itemLabel="笔成交"

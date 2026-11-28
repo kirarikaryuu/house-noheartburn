@@ -29,6 +29,7 @@ export interface PublicTransaction {
   layout: string;
   area_sqm: number;
   floor: string;
+  building_type: "洋房" | "小高层" | "大高层" | "unknown";
   total_price_yuan: number;
   unit_price_yuan: number;
 }
