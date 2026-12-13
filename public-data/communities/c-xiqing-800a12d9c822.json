@@ -12,25 +12,25 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
-    "status": "published",
-    "transaction_count": 4,
+    "month": "2026-11",
+    "status": "insufficient_sample",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 15114,
-    "median_total_price": 1379500,
-    "p25_unit_price": 14537,
-    "p75_unit_price": 15474,
+    "median_unit_price": null,
+    "median_total_price": null,
+    "p25_unit_price": null,
+    "p75_unit_price": null,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
-    "transaction_count": 4,
+    "month": "2026-11",
+    "transaction_count": 2,
     "source_count": 1,
-    "median_unit_price": 15114,
-    "median_total_price": 1379500,
-    "min_unit_price": 13300,
-    "max_unit_price": 16060
+    "median_unit_price": 14506,
+    "median_total_price": 1323000,
+    "min_unit_price": 13255,
+    "max_unit_price": 15756
   },
   "series": [
     {
@@ -311,9 +311,9 @@
     },
     {
       "month": "2026-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
+      "status": "insufficient_sample",
+      "transaction_count": 2,
+      "source_count": 1,
       "median_unit_price": null,
       "median_total_price": null,
       "p25_unit_price": null,
@@ -333,8 +333,8 @@
       ],
       "counts": [
         0,
-        9,
-        14,
+        10,
+        15,
         0,
         1
       ]
@@ -349,7 +349,7 @@
       ],
       "counts": [
         0,
-        23,
+        25,
         0,
         1,
         0
@@ -357,6 +357,24 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-18",
+      "layout": "3-1-1-1",
+      "area_sqm": 93.3,
+      "floor": "4/9",
+      "building_type": "洋房",
+      "total_price_yuan": 1470000,
+      "unit_price_yuan": 15756
+    },
+    {
+      "deal_date": "2026-11-17",
+      "layout": "2-1-1-1",
+      "area_sqm": 88.72,
+      "floor": "4/18",
+      "building_type": "小高层",
+      "total_price_yuan": 1176000,
+      "unit_price_yuan": 13255
+    },
     {
       "deal_date": "2026-10-31",
       "layout": "2-1-1-1",

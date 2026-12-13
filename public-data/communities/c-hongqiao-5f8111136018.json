@@ -13,24 +13,24 @@
   },
   "latest": {
     "month": "2026-11",
-    "status": "insufficient_sample",
-    "transaction_count": 2,
+    "status": "published",
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": null,
-    "median_total_price": null,
-    "p25_unit_price": null,
-    "p75_unit_price": null,
+    "median_unit_price": 5832,
+    "median_total_price": 380000,
+    "p25_unit_price": 5809,
+    "p75_unit_price": 6434,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
     "month": "2026-11",
-    "transaction_count": 2,
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": 5809,
-    "median_total_price": 375000,
+    "median_unit_price": 5832,
+    "median_total_price": 380000,
     "min_unit_price": 5786,
-    "max_unit_price": 5832
+    "max_unit_price": 7037
   },
   "series": [
     {
@@ -311,14 +311,14 @@
     },
     {
       "month": "2026-11",
-      "status": "insufficient_sample",
-      "transaction_count": 2,
+      "status": "published",
+      "transaction_count": 3,
       "source_count": 1,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
+      "median_unit_price": 5832,
+      "median_total_price": 380000,
+      "p25_unit_price": 5809,
+      "p75_unit_price": 6434,
+      "mom_pct": -25.3,
       "yoy_pct": null
     }
   ],
@@ -333,7 +333,7 @@
       ],
       "counts": [
         58,
-        51,
+        52,
         9,
         0,
         0
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        117,
+        118,
         1,
         0,
         0,
@@ -357,6 +357,15 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-16",
+      "layout": "2-1-1-1",
+      "area_sqm": 63.95,
+      "floor": "5/34",
+      "building_type": "大高层",
+      "total_price_yuan": 450000,
+      "unit_price_yuan": 7037
+    },
     {
       "deal_date": "2026-11-06",
       "layout": "2-1-1-1",

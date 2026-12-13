@@ -12,7 +12,7 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-08",
+    "month": "2026-11",
     "status": "insufficient_sample",
     "transaction_count": 1,
     "source_count": 1,
@@ -24,13 +24,13 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-08",
+    "month": "2026-11",
     "transaction_count": 1,
     "source_count": 1,
-    "median_unit_price": 8106,
-    "median_total_price": 570000,
-    "min_unit_price": 8106,
-    "max_unit_price": 8106
+    "median_unit_price": 8190,
+    "median_total_price": 573000,
+    "min_unit_price": 8190,
+    "max_unit_price": 8190
   },
   "series": [
     {
@@ -311,9 +311,9 @@
     },
     {
       "month": "2026-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
+      "status": "insufficient_sample",
+      "transaction_count": 1,
+      "source_count": 1,
       "median_unit_price": null,
       "median_total_price": null,
       "p25_unit_price": null,
@@ -333,7 +333,7 @@
       ],
       "counts": [
         0,
-        4,
+        5,
         2,
         0,
         0
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        6,
+        7,
         0,
         0,
         0,
@@ -357,6 +357,15 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-17",
+      "layout": "1-1-1-1",
+      "area_sqm": 69.96,
+      "floor": "24/26",
+      "building_type": "大高层",
+      "total_price_yuan": 573000,
+      "unit_price_yuan": 8190
+    },
     {
       "deal_date": "2026-08-05",
       "layout": "1-1-1-1",

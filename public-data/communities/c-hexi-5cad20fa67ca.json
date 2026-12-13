@@ -13,23 +13,23 @@
   },
   "latest": {
     "month": "2026-11",
-    "status": "insufficient_sample",
-    "transaction_count": 2,
+    "status": "published",
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": null,
-    "median_total_price": null,
-    "p25_unit_price": null,
-    "p75_unit_price": null,
+    "median_unit_price": 25682,
+    "median_total_price": 1360000,
+    "p25_unit_price": 24912,
+    "p75_unit_price": 39471,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
     "month": "2026-11",
-    "transaction_count": 2,
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": 39471,
-    "median_total_price": 1890000,
-    "min_unit_price": 25682,
+    "median_unit_price": 25682,
+    "median_total_price": 1360000,
+    "min_unit_price": 24143,
     "max_unit_price": 53260
   },
   "series": [
@@ -311,14 +311,14 @@
     },
     {
       "month": "2026-11",
-      "status": "insufficient_sample",
-      "transaction_count": 2,
+      "status": "published",
+      "transaction_count": 3,
       "source_count": 1,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
-      "mom_pct": null,
+      "median_unit_price": 25682,
+      "median_total_price": 1360000,
+      "p25_unit_price": 24912,
+      "p75_unit_price": 39471,
+      "mom_pct": 8.4,
       "yoy_pct": null
     }
   ],
@@ -332,7 +332,7 @@
         "≥144㎡"
       ],
       "counts": [
-        18,
+        19,
         9,
         3,
         2,
@@ -349,7 +349,7 @@
       ],
       "counts": [
         3,
-        22,
+        23,
         6,
         1,
         0
@@ -357,6 +357,15 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-18",
+      "layout": "",
+      "area_sqm": 56.33,
+      "floor": "5/7",
+      "building_type": "洋房",
+      "total_price_yuan": 1360000,
+      "unit_price_yuan": 24143
+    },
     {
       "deal_date": "2026-11-06",
       "layout": "1-0-0-0",

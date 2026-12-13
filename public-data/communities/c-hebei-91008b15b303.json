@@ -14,23 +14,23 @@
   "latest": {
     "month": "2026-11",
     "status": "published",
-    "transaction_count": 3,
+    "transaction_count": 6,
     "source_count": 1,
-    "median_unit_price": 9089,
-    "median_total_price": 515000,
-    "p25_unit_price": 6192,
-    "p75_unit_price": 9266,
+    "median_unit_price": 9113,
+    "median_total_price": 525000,
+    "p25_unit_price": 8891,
+    "p75_unit_price": 9366,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
     "month": "2026-11",
-    "transaction_count": 3,
+    "transaction_count": 6,
     "source_count": 1,
-    "median_unit_price": 9089,
-    "median_total_price": 515000,
+    "median_unit_price": 9113,
+    "median_total_price": 525000,
     "min_unit_price": 3295,
-    "max_unit_price": 9442
+    "max_unit_price": 13285
   },
   "series": [
     {
@@ -312,12 +312,12 @@
     {
       "month": "2026-11",
       "status": "published",
-      "transaction_count": 3,
+      "transaction_count": 6,
       "source_count": 1,
-      "median_unit_price": 9089,
-      "median_total_price": 515000,
-      "p25_unit_price": 6192,
-      "p75_unit_price": 9266,
+      "median_unit_price": 9113,
+      "median_total_price": 525000,
+      "p25_unit_price": 8891,
+      "p75_unit_price": 9366,
       "mom_pct": null,
       "yoy_pct": null
     }
@@ -332,8 +332,8 @@
         "≥144㎡"
       ],
       "counts": [
-        19,
-        11,
+        21,
+        12,
         0,
         0,
         0
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        29,
+        32,
         1,
         0,
         0,
@@ -357,6 +357,33 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-20",
+      "layout": "1-1-1-1",
+      "area_sqm": 56.66,
+      "floor": "17/24",
+      "building_type": "大高层",
+      "total_price_yuan": 500000,
+      "unit_price_yuan": 8825
+    },
+    {
+      "deal_date": "2026-11-15",
+      "layout": "1-1-1-1",
+      "area_sqm": 58.55,
+      "floor": "3/25",
+      "building_type": "大高层",
+      "total_price_yuan": 535000,
+      "unit_price_yuan": 9137
+    },
+    {
+      "deal_date": "2026-11-12",
+      "layout": "2-1-1-1",
+      "area_sqm": 68.5,
+      "floor": "2/6",
+      "building_type": "洋房",
+      "total_price_yuan": 910000,
+      "unit_price_yuan": 13285
+    },
     {
       "deal_date": "2026-11-07",
       "layout": "1-1-1-1",

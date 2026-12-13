@@ -11,13 +11,13 @@
   "latest": {
     "month": "2026-11",
     "status": "published",
-    "transaction_count": 55,
+    "transaction_count": 90,
     "source_count": 1,
-    "median_unit_price": 35672,
-    "median_total_price": 1727000,
-    "p25_unit_price": 29411,
-    "p75_unit_price": 43950,
-    "mom_pct": -9.5,
+    "median_unit_price": 37028,
+    "median_total_price": 1626000,
+    "p25_unit_price": 29071,
+    "p75_unit_price": 45783,
+    "mom_pct": -6.1,
     "yoy_pct": null
   },
   "series": [
@@ -300,944 +300,29 @@
     {
       "month": "2026-11",
       "status": "published",
-      "transaction_count": 55,
+      "transaction_count": 90,
       "source_count": 1,
-      "median_unit_price": 35672,
-      "median_total_price": 1727000,
-      "p25_unit_price": 29411,
-      "p75_unit_price": 43950,
-      "mom_pct": -9.5,
+      "median_unit_price": 37028,
+      "median_total_price": 1626000,
+      "p25_unit_price": 29071,
+      "p75_unit_price": 45783,
+      "mom_pct": -6.1,
       "yoy_pct": null
     }
   ],
   "submarkets": [
     {
-      "name": "南营门街",
-      "latest": {
-        "month": "2026-11",
-        "status": "published",
-        "transaction_count": 9,
-        "source_count": 1,
-        "median_unit_price": 43338,
-        "median_total_price": 2850000,
-        "p25_unit_price": 41032,
-        "p75_unit_price": 44776,
-        "mom_pct": 8.0,
-        "yoy_pct": null
-      },
-      "series": [
-        {
-          "month": "2024-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-03",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-04",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-05",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-06",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-07",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-08",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-09",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-10",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
-          "status": "published",
-          "transaction_count": 39,
-          "source_count": 1,
-          "median_unit_price": 38703,
-          "median_total_price": 2040000,
-          "p25_unit_price": 30668,
-          "p75_unit_price": 45226,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
-          "status": "published",
-          "transaction_count": 64,
-          "source_count": 1,
-          "median_unit_price": 41910,
-          "median_total_price": 1758000,
-          "p25_unit_price": 33679,
-          "p75_unit_price": 49796,
-          "mom_pct": 8.3,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-05",
-          "status": "published",
-          "transaction_count": 50,
-          "source_count": 1,
-          "median_unit_price": 41474,
-          "median_total_price": 1755000,
-          "p25_unit_price": 36151,
-          "p75_unit_price": 45940,
-          "mom_pct": -1.0,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-06",
-          "status": "published",
-          "transaction_count": 48,
-          "source_count": 1,
-          "median_unit_price": 41852,
-          "median_total_price": 1942500,
-          "p25_unit_price": 35162,
-          "p75_unit_price": 49258,
-          "mom_pct": 0.9,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-07",
-          "status": "published",
-          "transaction_count": 32,
-          "source_count": 1,
-          "median_unit_price": 39791,
-          "median_total_price": 1967500,
-          "p25_unit_price": 34357,
-          "p75_unit_price": 47856,
-          "mom_pct": -4.9,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-08",
-          "status": "published",
-          "transaction_count": 27,
-          "source_count": 1,
-          "median_unit_price": 36772,
-          "median_total_price": 1930000,
-          "p25_unit_price": 33897,
-          "p75_unit_price": 44218,
-          "mom_pct": -7.6,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-09",
-          "status": "published",
-          "transaction_count": 15,
-          "source_count": 1,
-          "median_unit_price": 39606,
-          "median_total_price": 2560000,
-          "p25_unit_price": 31600,
-          "p75_unit_price": 46374,
-          "mom_pct": 7.7,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-10",
-          "status": "published",
-          "transaction_count": 23,
-          "source_count": 1,
-          "median_unit_price": 40137,
-          "median_total_price": 2040000,
-          "p25_unit_price": 33154,
-          "p75_unit_price": 47707,
-          "mom_pct": 1.3,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-11",
-          "status": "published",
-          "transaction_count": 9,
-          "source_count": 1,
-          "median_unit_price": 43338,
-          "median_total_price": 2850000,
-          "p25_unit_price": 41032,
-          "p75_unit_price": 44776,
-          "mom_pct": 8.0,
-          "yoy_pct": null
-        }
-      ]
-    },
-    {
-      "name": "新兴街",
-      "latest": {
-        "month": "2026-11",
-        "status": "published",
-        "transaction_count": 5,
-        "source_count": 1,
-        "median_unit_price": 36971,
-        "median_total_price": 1776000,
-        "p25_unit_price": 29823,
-        "p75_unit_price": 46526,
-        "mom_pct": -0.4,
-        "yoy_pct": null
-      },
-      "series": [
-        {
-          "month": "2024-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-03",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-04",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-05",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-06",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-07",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-08",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-09",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-10",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
-          "status": "published",
-          "transaction_count": 47,
-          "source_count": 1,
-          "median_unit_price": 36960,
-          "median_total_price": 1820000,
-          "p25_unit_price": 32771,
-          "p75_unit_price": 47108,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
-          "status": "published",
-          "transaction_count": 45,
-          "source_count": 1,
-          "median_unit_price": 38440,
-          "median_total_price": 1750000,
-          "p25_unit_price": 33787,
-          "p75_unit_price": 47000,
-          "mom_pct": 4.0,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-05",
-          "status": "published",
-          "transaction_count": 45,
-          "source_count": 1,
-          "median_unit_price": 37415,
-          "median_total_price": 1735979,
-          "p25_unit_price": 31494,
-          "p75_unit_price": 43044,
-          "mom_pct": -2.7,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-06",
-          "status": "published",
-          "transaction_count": 34,
-          "source_count": 1,
-          "median_unit_price": 41248,
-          "median_total_price": 1632500,
-          "p25_unit_price": 35398,
-          "p75_unit_price": 46761,
-          "mom_pct": 10.2,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-07",
-          "status": "published",
-          "transaction_count": 25,
-          "source_count": 1,
-          "median_unit_price": 37372,
-          "median_total_price": 1831000,
-          "p25_unit_price": 31072,
-          "p75_unit_price": 43178,
-          "mom_pct": -9.4,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-08",
-          "status": "published",
-          "transaction_count": 14,
-          "source_count": 1,
-          "median_unit_price": 36897,
-          "median_total_price": 1741500,
-          "p25_unit_price": 31087,
-          "p75_unit_price": 41457,
-          "mom_pct": -1.3,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-09",
-          "status": "published",
-          "transaction_count": 14,
-          "source_count": 1,
-          "median_unit_price": 33850,
-          "median_total_price": 2287500,
-          "p25_unit_price": 32037,
-          "p75_unit_price": 37159,
-          "mom_pct": -8.3,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-10",
-          "status": "published",
-          "transaction_count": 17,
-          "source_count": 1,
-          "median_unit_price": 37134,
-          "median_total_price": 1805000,
-          "p25_unit_price": 30073,
-          "p75_unit_price": 40407,
-          "mom_pct": 9.7,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-11",
-          "status": "published",
-          "transaction_count": 5,
-          "source_count": 1,
-          "median_unit_price": 36971,
-          "median_total_price": 1776000,
-          "p25_unit_price": 29823,
-          "p75_unit_price": 46526,
-          "mom_pct": -0.4,
-          "yoy_pct": null
-        }
-      ]
-    },
-    {
-      "name": "南市",
-      "latest": {
-        "month": "2026-11",
-        "status": "published",
-        "transaction_count": 6,
-        "source_count": 1,
-        "median_unit_price": 34967,
-        "median_total_price": 1781000,
-        "p25_unit_price": 27947,
-        "p75_unit_price": 35938,
-        "mom_pct": -7.1,
-        "yoy_pct": null
-      },
-      "series": [
-        {
-          "month": "2024-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-03",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-04",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-05",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-06",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-07",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-08",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-09",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-10",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-11",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2025-12",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-01",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-02",
-          "status": "no_data",
-          "transaction_count": 0,
-          "source_count": 0,
-          "median_unit_price": null,
-          "median_total_price": null,
-          "p25_unit_price": null,
-          "p75_unit_price": null,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
-          "status": "published",
-          "transaction_count": 37,
-          "source_count": 1,
-          "median_unit_price": 38092,
-          "median_total_price": 2160000,
-          "p25_unit_price": 30026,
-          "p75_unit_price": 45223,
-          "mom_pct": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
-          "status": "published",
-          "transaction_count": 36,
-          "source_count": 1,
-          "median_unit_price": 35348,
-          "median_total_price": 1562500,
-          "p25_unit_price": 24922,
-          "p75_unit_price": 42339,
-          "mom_pct": -7.2,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-05",
-          "status": "published",
-          "transaction_count": 34,
-          "source_count": 1,
-          "median_unit_price": 33985,
-          "median_total_price": 1606000,
-          "p25_unit_price": 23632,
-          "p75_unit_price": 43520,
-          "mom_pct": -3.9,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-06",
-          "status": "published",
-          "transaction_count": 36,
-          "source_count": 1,
-          "median_unit_price": 31040,
-          "median_total_price": 1335000,
-          "p25_unit_price": 22638,
-          "p75_unit_price": 42450,
-          "mom_pct": -8.7,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-07",
-          "status": "published",
-          "transaction_count": 25,
-          "source_count": 1,
-          "median_unit_price": 31303,
-          "median_total_price": 1675000,
-          "p25_unit_price": 23188,
-          "p75_unit_price": 39988,
-          "mom_pct": 0.8,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-08",
-          "status": "published",
-          "transaction_count": 35,
-          "source_count": 1,
-          "median_unit_price": 35327,
-          "median_total_price": 1960000,
-          "p25_unit_price": 24301,
-          "p75_unit_price": 39576,
-          "mom_pct": 12.9,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-09",
-          "status": "published",
-          "transaction_count": 12,
-          "source_count": 1,
-          "median_unit_price": 37590,
-          "median_total_price": 3815000,
-          "p25_unit_price": 27318,
-          "p75_unit_price": 41492,
-          "mom_pct": 6.4,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-10",
-          "status": "published",
-          "transaction_count": 13,
-          "source_count": 1,
-          "median_unit_price": 37624,
-          "median_total_price": 2020000,
-          "p25_unit_price": 34810,
-          "p75_unit_price": 41976,
-          "mom_pct": 0.1,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-11",
-          "status": "published",
-          "transaction_count": 6,
-          "source_count": 1,
-          "median_unit_price": 34967,
-          "median_total_price": 1781000,
-          "p25_unit_price": 27947,
-          "p75_unit_price": 35938,
-          "mom_pct": -7.1,
-          "yoy_pct": null
-        }
-      ]
-    },
-    {
       "name": "体育馆街",
       "latest": {
         "month": "2026-11",
         "status": "published",
-        "transaction_count": 11,
+        "transaction_count": 22,
         "source_count": 1,
-        "median_unit_price": 33814,
-        "median_total_price": 1505000,
-        "p25_unit_price": 28970,
-        "p75_unit_price": 45988,
-        "mom_pct": -18.2,
+        "median_unit_price": 42670,
+        "median_total_price": 1547500,
+        "p25_unit_price": 28396,
+        "p75_unit_price": 53030,
+        "mom_pct": 3.2,
         "yoy_pct": null
       },
       "series": [
@@ -1520,13 +605,623 @@
         {
           "month": "2026-11",
           "status": "published",
+          "transaction_count": 22,
+          "source_count": 1,
+          "median_unit_price": 42670,
+          "median_total_price": 1547500,
+          "p25_unit_price": 28396,
+          "p75_unit_price": 53030,
+          "mom_pct": 3.2,
+          "yoy_pct": null
+        }
+      ]
+    },
+    {
+      "name": "南营门街",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 19,
+        "source_count": 1,
+        "median_unit_price": 42229,
+        "median_total_price": 2546000,
+        "p25_unit_price": 38366,
+        "p75_unit_price": 45254,
+        "mom_pct": 5.2,
+        "yoy_pct": null
+      },
+      "series": [
+        {
+          "month": "2024-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-03",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-04",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-05",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-06",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-07",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-08",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-09",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-10",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-03",
+          "status": "published",
+          "transaction_count": 39,
+          "source_count": 1,
+          "median_unit_price": 38703,
+          "median_total_price": 2040000,
+          "p25_unit_price": 30668,
+          "p75_unit_price": 45226,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-04",
+          "status": "published",
+          "transaction_count": 64,
+          "source_count": 1,
+          "median_unit_price": 41910,
+          "median_total_price": 1758000,
+          "p25_unit_price": 33679,
+          "p75_unit_price": 49796,
+          "mom_pct": 8.3,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-05",
+          "status": "published",
+          "transaction_count": 50,
+          "source_count": 1,
+          "median_unit_price": 41474,
+          "median_total_price": 1755000,
+          "p25_unit_price": 36151,
+          "p75_unit_price": 45940,
+          "mom_pct": -1.0,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-06",
+          "status": "published",
+          "transaction_count": 48,
+          "source_count": 1,
+          "median_unit_price": 41852,
+          "median_total_price": 1942500,
+          "p25_unit_price": 35162,
+          "p75_unit_price": 49258,
+          "mom_pct": 0.9,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-07",
+          "status": "published",
+          "transaction_count": 32,
+          "source_count": 1,
+          "median_unit_price": 39791,
+          "median_total_price": 1967500,
+          "p25_unit_price": 34357,
+          "p75_unit_price": 47856,
+          "mom_pct": -4.9,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "status": "published",
+          "transaction_count": 27,
+          "source_count": 1,
+          "median_unit_price": 36772,
+          "median_total_price": 1930000,
+          "p25_unit_price": 33897,
+          "p75_unit_price": 44218,
+          "mom_pct": -7.6,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "status": "published",
+          "transaction_count": 15,
+          "source_count": 1,
+          "median_unit_price": 39606,
+          "median_total_price": 2560000,
+          "p25_unit_price": 31600,
+          "p75_unit_price": 46374,
+          "mom_pct": 7.7,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "status": "published",
+          "transaction_count": 23,
+          "source_count": 1,
+          "median_unit_price": 40137,
+          "median_total_price": 2040000,
+          "p25_unit_price": 33154,
+          "p75_unit_price": 47707,
+          "mom_pct": 1.3,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "published",
+          "transaction_count": 19,
+          "source_count": 1,
+          "median_unit_price": 42229,
+          "median_total_price": 2546000,
+          "p25_unit_price": 38366,
+          "p75_unit_price": 45254,
+          "mom_pct": 5.2,
+          "yoy_pct": null
+        }
+      ]
+    },
+    {
+      "name": "南市",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 11,
+        "source_count": 1,
+        "median_unit_price": 34262,
+        "median_total_price": 1642000,
+        "p25_unit_price": 23570,
+        "p75_unit_price": 36556,
+        "mom_pct": -8.9,
+        "yoy_pct": null
+      },
+      "series": [
+        {
+          "month": "2024-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-03",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-04",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-05",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-06",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-07",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-08",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-09",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-10",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-03",
+          "status": "published",
+          "transaction_count": 37,
+          "source_count": 1,
+          "median_unit_price": 38092,
+          "median_total_price": 2160000,
+          "p25_unit_price": 30026,
+          "p75_unit_price": 45223,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-04",
+          "status": "published",
+          "transaction_count": 36,
+          "source_count": 1,
+          "median_unit_price": 35348,
+          "median_total_price": 1562500,
+          "p25_unit_price": 24922,
+          "p75_unit_price": 42339,
+          "mom_pct": -7.2,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-05",
+          "status": "published",
+          "transaction_count": 34,
+          "source_count": 1,
+          "median_unit_price": 33985,
+          "median_total_price": 1606000,
+          "p25_unit_price": 23632,
+          "p75_unit_price": 43520,
+          "mom_pct": -3.9,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-06",
+          "status": "published",
+          "transaction_count": 36,
+          "source_count": 1,
+          "median_unit_price": 31040,
+          "median_total_price": 1335000,
+          "p25_unit_price": 22638,
+          "p75_unit_price": 42450,
+          "mom_pct": -8.7,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-07",
+          "status": "published",
+          "transaction_count": 25,
+          "source_count": 1,
+          "median_unit_price": 31303,
+          "median_total_price": 1675000,
+          "p25_unit_price": 23188,
+          "p75_unit_price": 39988,
+          "mom_pct": 0.8,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "status": "published",
+          "transaction_count": 35,
+          "source_count": 1,
+          "median_unit_price": 35327,
+          "median_total_price": 1960000,
+          "p25_unit_price": 24301,
+          "p75_unit_price": 39576,
+          "mom_pct": 12.9,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "status": "published",
+          "transaction_count": 12,
+          "source_count": 1,
+          "median_unit_price": 37590,
+          "median_total_price": 3815000,
+          "p25_unit_price": 27318,
+          "p75_unit_price": 41492,
+          "mom_pct": 6.4,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "status": "published",
+          "transaction_count": 13,
+          "source_count": 1,
+          "median_unit_price": 37624,
+          "median_total_price": 2020000,
+          "p25_unit_price": 34810,
+          "p75_unit_price": 41976,
+          "mom_pct": 0.1,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "published",
           "transaction_count": 11,
           "source_count": 1,
-          "median_unit_price": 33814,
-          "median_total_price": 1505000,
-          "p25_unit_price": 28970,
-          "p75_unit_price": 45988,
-          "mom_pct": -18.2,
+          "median_unit_price": 34262,
+          "median_total_price": 1642000,
+          "p25_unit_price": 23570,
+          "p75_unit_price": 36556,
+          "mom_pct": -8.9,
           "yoy_pct": null
         }
       ]
@@ -1841,13 +1536,13 @@
       "latest": {
         "month": "2026-11",
         "status": "published",
-        "transaction_count": 10,
+        "transaction_count": 16,
         "source_count": 1,
-        "median_unit_price": 31828,
-        "median_total_price": 2170000,
-        "p25_unit_price": 29012,
-        "p75_unit_price": 40360,
-        "mom_pct": -6.0,
+        "median_unit_price": 30798,
+        "median_total_price": 1639000,
+        "p25_unit_price": 28872,
+        "p75_unit_price": 42279,
+        "mom_pct": -9.0,
         "yoy_pct": null
       },
       "series": [
@@ -2130,19 +1825,352 @@
         {
           "month": "2026-11",
           "status": "published",
-          "transaction_count": 10,
+          "transaction_count": 16,
           "source_count": 1,
-          "median_unit_price": 31828,
-          "median_total_price": 2170000,
-          "p25_unit_price": 29012,
-          "p75_unit_price": 40360,
-          "mom_pct": -6.0,
+          "median_unit_price": 30798,
+          "median_total_price": 1639000,
+          "p25_unit_price": 28872,
+          "p75_unit_price": 42279,
+          "mom_pct": -9.0,
+          "yoy_pct": null
+        }
+      ]
+    },
+    {
+      "name": "新兴街",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 7,
+        "source_count": 1,
+        "median_unit_price": 29823,
+        "median_total_price": 1660000,
+        "p25_unit_price": 25765,
+        "p75_unit_price": 41748,
+        "mom_pct": -19.7,
+        "yoy_pct": null
+      },
+      "series": [
+        {
+          "month": "2024-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-03",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-04",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-05",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-06",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-07",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-08",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-09",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-10",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-11",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2025-12",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-01",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-02",
+          "status": "no_data",
+          "transaction_count": 0,
+          "source_count": 0,
+          "median_unit_price": null,
+          "median_total_price": null,
+          "p25_unit_price": null,
+          "p75_unit_price": null,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-03",
+          "status": "published",
+          "transaction_count": 47,
+          "source_count": 1,
+          "median_unit_price": 36960,
+          "median_total_price": 1820000,
+          "p25_unit_price": 32771,
+          "p75_unit_price": 47108,
+          "mom_pct": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-04",
+          "status": "published",
+          "transaction_count": 45,
+          "source_count": 1,
+          "median_unit_price": 38440,
+          "median_total_price": 1750000,
+          "p25_unit_price": 33787,
+          "p75_unit_price": 47000,
+          "mom_pct": 4.0,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-05",
+          "status": "published",
+          "transaction_count": 45,
+          "source_count": 1,
+          "median_unit_price": 37415,
+          "median_total_price": 1735979,
+          "p25_unit_price": 31494,
+          "p75_unit_price": 43044,
+          "mom_pct": -2.7,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-06",
+          "status": "published",
+          "transaction_count": 34,
+          "source_count": 1,
+          "median_unit_price": 41248,
+          "median_total_price": 1632500,
+          "p25_unit_price": 35398,
+          "p75_unit_price": 46761,
+          "mom_pct": 10.2,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-07",
+          "status": "published",
+          "transaction_count": 25,
+          "source_count": 1,
+          "median_unit_price": 37372,
+          "median_total_price": 1831000,
+          "p25_unit_price": 31072,
+          "p75_unit_price": 43178,
+          "mom_pct": -9.4,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "status": "published",
+          "transaction_count": 14,
+          "source_count": 1,
+          "median_unit_price": 36897,
+          "median_total_price": 1741500,
+          "p25_unit_price": 31087,
+          "p75_unit_price": 41457,
+          "mom_pct": -1.3,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "status": "published",
+          "transaction_count": 14,
+          "source_count": 1,
+          "median_unit_price": 33850,
+          "median_total_price": 2287500,
+          "p25_unit_price": 32037,
+          "p75_unit_price": 37159,
+          "mom_pct": -8.3,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "status": "published",
+          "transaction_count": 17,
+          "source_count": 1,
+          "median_unit_price": 37134,
+          "median_total_price": 1805000,
+          "p25_unit_price": 30073,
+          "p75_unit_price": 40407,
+          "mom_pct": 9.7,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
+          "status": "published",
+          "transaction_count": 7,
+          "source_count": 1,
+          "median_unit_price": 29823,
+          "median_total_price": 1660000,
+          "p25_unit_price": 25765,
+          "p75_unit_price": 41748,
+          "mom_pct": -19.7,
           "yoy_pct": null
         }
       ]
     }
   ],
   "communities": [
+    {
+      "id": "heping-f775b3cab6c3",
+      "slug": "c-heping-f775b3cab6c3",
+      "name": "大理道",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 134146,
+        "median_total_price": 1540000,
+        "min_unit_price": 134146,
+        "max_unit_price": 134146
+      }
+    },
     {
       "id": "heping-17e6c502d8ee",
       "slug": "c-heping-17e6c502d8ee",
@@ -2281,6 +2309,34 @@
         "median_total_price": 870000,
         "min_unit_price": 99202,
         "max_unit_price": 99202
+      }
+    },
+    {
+      "id": "heping-5085deb5dfa2",
+      "slug": "c-heping-5085deb5dfa2",
+      "name": "河大宿舍",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 97669,
+        "median_total_price": 1550000,
+        "min_unit_price": 97669,
+        "max_unit_price": 97669
       }
     },
     {
@@ -2533,6 +2589,34 @@
         "median_total_price": 830000,
         "min_unit_price": 80583,
         "max_unit_price": 80583
+      }
+    },
+    {
+      "id": "heping-4d6850d1b401",
+      "slug": "c-heping-4d6850d1b401",
+      "name": "信华南里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 80402,
+        "median_total_price": 800000,
+        "min_unit_price": 80402,
+        "max_unit_price": 80402
       }
     },
     {
@@ -3065,34 +3149,6 @@
         "median_total_price": 687000,
         "min_unit_price": 69254,
         "max_unit_price": 69254
-      }
-    },
-    {
-      "id": "heping-4d6850d1b401",
-      "slug": "c-heping-4d6850d1b401",
-      "name": "信华南里",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-04",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-04",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 69232,
-        "median_total_price": 930000,
-        "min_unit_price": 48544,
-        "max_unit_price": 89921
       }
     },
     {
@@ -4104,6 +4160,34 @@
       }
     },
     {
+      "id": "heping-979ffb24ae53",
+      "slug": "c-heping-979ffb24ae53",
+      "name": "平川里",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 57757,
+        "median_total_price": 1545000,
+        "min_unit_price": 57757,
+        "max_unit_price": 57757
+      }
+    },
+    {
       "id": "heping-78dc855bbe0b",
       "slug": "c-heping-78dc855bbe0b",
       "name": "信义里(小白楼)",
@@ -4412,34 +4496,6 @@
       }
     },
     {
-      "id": "heping-457bfea11769",
-      "slug": "c-heping-457bfea11769",
-      "name": "怀远里",
-      "submarket": "南市",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 55427,
-        "median_total_price": 1920000,
-        "min_unit_price": 55427,
-        "max_unit_price": 55427
-      }
-    },
-    {
       "id": "heping-662351a87e11",
       "slug": "c-heping-662351a87e11",
       "name": "全业里",
@@ -4493,6 +4549,34 @@
         "median_total_price": 708000,
         "min_unit_price": 55356,
         "max_unit_price": 55356
+      }
+    },
+    {
+      "id": "heping-42fccbeb46d5",
+      "slug": "c-heping-42fccbeb46d5",
+      "name": "郑业里",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 3,
+        "source_count": 1,
+        "median_unit_price": 55058,
+        "median_total_price": 2442000,
+        "p25_unit_price": 52991,
+        "p75_unit_price": 60831,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 3,
+        "source_count": 1,
+        "median_unit_price": 55058,
+        "median_total_price": 2442000,
+        "min_unit_price": 50924,
+        "max_unit_price": 66604
       }
     },
     {
@@ -4608,6 +4692,34 @@
       }
     },
     {
+      "id": "heping-dbd67f098176",
+      "slug": "c-heping-dbd67f098176",
+      "name": "天兴里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": 54824,
+        "median_total_price": 1899000,
+        "min_unit_price": 44562,
+        "max_unit_price": 65085
+      }
+    },
+    {
       "id": "heping-653b39852c19",
       "slug": "c-heping-653b39852c19",
       "name": "五爱里",
@@ -4720,6 +4832,34 @@
       }
     },
     {
+      "id": "heping-90ce9519b827",
+      "slug": "c-heping-90ce9519b827",
+      "name": "福林里",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 53732,
+        "median_total_price": 2390000,
+        "min_unit_price": 53732,
+        "max_unit_price": 53732
+      }
+    },
+    {
       "id": "heping-197834de2ccf",
       "slug": "c-heping-197834de2ccf",
       "name": "云峰里",
@@ -4773,34 +4913,6 @@
         "median_total_price": 840000,
         "min_unit_price": 50184,
         "max_unit_price": 56766
-      }
-    },
-    {
-      "id": "heping-42fccbeb46d5",
-      "slug": "c-heping-42fccbeb46d5",
-      "name": "郑业里",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 52991,
-        "median_total_price": 2421000,
-        "min_unit_price": 50924,
-        "max_unit_price": 55058
       }
     },
     {
@@ -4913,34 +5025,6 @@
         "median_total_price": 1568000,
         "min_unit_price": 52635,
         "max_unit_price": 52635
-      }
-    },
-    {
-      "id": "heping-5085deb5dfa2",
-      "slug": "c-heping-5085deb5dfa2",
-      "name": "河大宿舍",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-08",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-08",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 52169,
-        "median_total_price": 3500000,
-        "min_unit_price": 52169,
-        "max_unit_price": 52169
       }
     },
     {
@@ -5140,6 +5224,34 @@
       }
     },
     {
+      "id": "heping-457bfea11769",
+      "slug": "c-heping-457bfea11769",
+      "name": "怀远里",
+      "submarket": "南市",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": 50962,
+        "median_total_price": 1783000,
+        "min_unit_price": 46497,
+        "max_unit_price": 55427
+      }
+    },
+    {
       "id": "heping-5151cfa3ea53",
       "slug": "c-heping-5151cfa3ea53",
       "name": "老华利里",
@@ -5165,34 +5277,6 @@
         "median_total_price": 736000,
         "min_unit_price": 50900,
         "max_unit_price": 50900
-      }
-    },
-    {
-      "id": "heping-90ce9519b827",
-      "slug": "c-heping-90ce9519b827",
-      "name": "福林里",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "published",
-        "transaction_count": 4,
-        "source_count": 1,
-        "median_unit_price": 50635,
-        "median_total_price": 2665000,
-        "p25_unit_price": 48730,
-        "p75_unit_price": 52312,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 4,
-        "source_count": 1,
-        "median_unit_price": 50635,
-        "median_total_price": 2665000,
-        "min_unit_price": 43941,
-        "max_unit_price": 56416
       }
     },
     {
@@ -6064,6 +6148,34 @@
       }
     },
     {
+      "id": "heping-db9af6cf6c9c",
+      "slug": "c-heping-db9af6cf6c9c",
+      "name": "晨光里",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 46358,
+        "median_total_price": 840000,
+        "min_unit_price": 46358,
+        "max_unit_price": 46358
+      }
+    },
+    {
       "id": "heping-ae77e0280bba",
       "slug": "c-heping-ae77e0280bba",
       "name": "新文化花园新景",
@@ -6117,6 +6229,34 @@
         "median_total_price": 725000,
         "min_unit_price": 45973,
         "max_unit_price": 45973
+      }
+    },
+    {
+      "id": "heping-27b4e9043c69",
+      "slug": "c-heping-27b4e9043c69",
+      "name": "吉星北里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 45695,
+        "median_total_price": 2850000,
+        "min_unit_price": 45695,
+        "max_unit_price": 45695
       }
     },
     {
@@ -6232,34 +6372,6 @@
       }
     },
     {
-      "id": "heping-b285c3af56f4",
-      "slug": "c-heping-b285c3af56f4",
-      "name": "世昌里",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "published",
-        "transaction_count": 3,
-        "source_count": 1,
-        "median_unit_price": 45477,
-        "median_total_price": 1260000,
-        "p25_unit_price": 38260,
-        "p75_unit_price": 48824,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 3,
-        "source_count": 1,
-        "median_unit_price": 45477,
-        "median_total_price": 1260000,
-        "min_unit_price": 31042,
-        "max_unit_price": 52170
-      }
-    },
-    {
       "id": "heping-2d19ca339a59",
       "slug": "c-heping-2d19ca339a59",
       "name": "松寿里",
@@ -6285,6 +6397,34 @@
         "median_total_price": 2120000,
         "min_unit_price": 45425,
         "max_unit_price": 45425
+      }
+    },
+    {
+      "id": "heping-5dfd9c8d4ca6",
+      "slug": "c-heping-5dfd9c8d4ca6",
+      "name": "崇德里",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": 44914,
+        "median_total_price": 825000,
+        "min_unit_price": 33451,
+        "max_unit_price": 56378
       }
     },
     {
@@ -6344,15 +6484,15 @@
       }
     },
     {
-      "id": "heping-dbd67f098176",
-      "slug": "c-heping-dbd67f098176",
-      "name": "天兴里",
-      "submarket": "南营门街",
+      "id": "heping-d035ebc8c12a",
+      "slug": "c-heping-d035ebc8c12a",
+      "name": "泰华里",
+      "submarket": "体育馆街",
       "property_use": "unknown",
       "latest": {
         "month": "2026-11",
         "status": "insufficient_sample",
-        "transaction_count": 1,
+        "transaction_count": 2,
         "source_count": 1,
         "median_unit_price": null,
         "median_total_price": null,
@@ -6363,12 +6503,12 @@
       },
       "observation": {
         "month": "2026-11",
-        "transaction_count": 1,
+        "transaction_count": 2,
         "source_count": 1,
-        "median_unit_price": 44562,
-        "median_total_price": 2618000,
-        "min_unit_price": 44562,
-        "max_unit_price": 44562
+        "median_unit_price": 44670,
+        "median_total_price": 1645000,
+        "min_unit_price": 42853,
+        "max_unit_price": 46486
       }
     },
     {
@@ -6652,6 +6792,34 @@
       }
     },
     {
+      "id": "heping-b285c3af56f4",
+      "slug": "c-heping-b285c3af56f4",
+      "name": "世昌里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": 43872,
+        "median_total_price": 1444500,
+        "min_unit_price": 39859,
+        "max_unit_price": 47886
+      }
+    },
+    {
       "id": "heping-218718de3cd0",
       "slug": "c-heping-218718de3cd0",
       "name": "融创星美御",
@@ -6764,34 +6932,6 @@
       }
     },
     {
-      "id": "heping-39ec0a9ab104",
-      "slug": "c-heping-39ec0a9ab104",
-      "name": "吉利花园",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "published",
-        "transaction_count": 4,
-        "source_count": 1,
-        "median_unit_price": 43502,
-        "median_total_price": 2895000,
-        "p25_unit_price": 41802,
-        "p75_unit_price": 50682,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 4,
-        "source_count": 1,
-        "median_unit_price": 43502,
-        "median_total_price": 2895000,
-        "min_unit_price": 40523,
-        "max_unit_price": 68399
-      }
-    },
-    {
       "id": "heping-52c562f48acd",
       "slug": "c-heping-52c562f48acd",
       "name": "文彬里",
@@ -6901,34 +7041,6 @@
         "median_total_price": 1620000,
         "min_unit_price": 43200,
         "max_unit_price": 43200
-      }
-    },
-    {
-      "id": "heping-871c758dc10b",
-      "slug": "c-heping-871c758dc10b",
-      "name": "河新里",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 43099,
-        "median_total_price": 3800000,
-        "min_unit_price": 43099,
-        "max_unit_price": 43099
       }
     },
     {
@@ -7212,6 +7324,34 @@
       }
     },
     {
+      "id": "heping-4a4a44d99304",
+      "slug": "c-heping-4a4a44d99304",
+      "name": "复新楼",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 42478,
+        "median_total_price": 720000,
+        "min_unit_price": 42478,
+        "max_unit_price": 42478
+      }
+    },
+    {
       "id": "heping-65ed84f3f771",
       "slug": "c-heping-65ed84f3f771",
       "name": "建津里",
@@ -7268,6 +7408,34 @@
       }
     },
     {
+      "id": "heping-39ec0a9ab104",
+      "slug": "c-heping-39ec0a9ab104",
+      "name": "吉利花园",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 5,
+        "source_count": 1,
+        "median_unit_price": 42229,
+        "median_total_price": 2940000,
+        "p25_unit_price": 40523,
+        "p75_unit_price": 44776,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 5,
+        "source_count": 1,
+        "median_unit_price": 42229,
+        "median_total_price": 2940000,
+        "min_unit_price": 38137,
+        "max_unit_price": 68399
+      }
+    },
+    {
       "id": "heping-e20de38d49d8",
       "slug": "c-heping-e20de38d49d8",
       "name": "河南路",
@@ -7321,34 +7489,6 @@
         "median_total_price": 1578000,
         "min_unit_price": 42159,
         "max_unit_price": 42159
-      }
-    },
-    {
-      "id": "heping-3d58fac9d742",
-      "slug": "c-heping-3d58fac9d742",
-      "name": "文化村",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-06",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-06",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 41960,
-        "median_total_price": 1843000,
-        "min_unit_price": 39020,
-        "max_unit_price": 44899
       }
     },
     {
@@ -7489,6 +7629,34 @@
         "median_total_price": 1515000,
         "min_unit_price": 41632,
         "max_unit_price": 41632
+      }
+    },
+    {
+      "id": "heping-361d866511ad",
+      "slug": "c-heping-361d866511ad",
+      "name": "三盛里",
+      "submarket": "",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 41369,
+        "median_total_price": 834000,
+        "min_unit_price": 41369,
+        "max_unit_price": 41369
       }
     },
     {
@@ -8248,6 +8416,34 @@
       }
     },
     {
+      "id": "heping-ce43ec2bb8ce",
+      "slug": "c-heping-ce43ec2bb8ce",
+      "name": "市政里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 38596,
+        "median_total_price": 2420000,
+        "min_unit_price": 38596,
+        "max_unit_price": 38596
+      }
+    },
+    {
       "id": "heping-51418514d8da",
       "slug": "c-heping-51418514d8da",
       "name": "宁远里",
@@ -8668,34 +8864,6 @@
       }
     },
     {
-      "id": "heping-315f362048af",
-      "slug": "c-heping-315f362048af",
-      "name": "荣庆园",
-      "submarket": "南市",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 37178,
-        "median_total_price": 2630000,
-        "min_unit_price": 37178,
-        "max_unit_price": 37178
-      }
-    },
-    {
       "id": "heping-7cad06f57a79",
       "slug": "c-heping-7cad06f57a79",
       "name": "碧云里",
@@ -8724,31 +8892,31 @@
       }
     },
     {
-      "id": "heping-ce43ec2bb8ce",
-      "slug": "c-heping-ce43ec2bb8ce",
-      "name": "市政里",
-      "submarket": "南营门街",
+      "id": "heping-315f362048af",
+      "slug": "c-heping-315f362048af",
+      "name": "荣庆园",
+      "submarket": "南市",
       "property_use": "unknown",
       "latest": {
-        "month": "2026-07",
-        "status": "published",
-        "transaction_count": 4,
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
         "source_count": 1,
-        "median_unit_price": 37020,
-        "median_total_price": 2180000,
-        "p25_unit_price": 35504,
-        "p75_unit_price": 41772,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
         "mom_pct": null,
         "yoy_pct": null
       },
       "observation": {
-        "month": "2026-07",
-        "transaction_count": 4,
+        "month": "2026-11",
+        "transaction_count": 1,
         "source_count": 1,
-        "median_unit_price": 37020,
-        "median_total_price": 2180000,
-        "min_unit_price": 35247,
-        "max_unit_price": 51742
+        "median_unit_price": 37086,
+        "median_total_price": 2678000,
+        "min_unit_price": 37086,
+        "max_unit_price": 37086
       }
     },
     {
@@ -8836,34 +9004,6 @@
       }
     },
     {
-      "id": "heping-a6dc17b40daf",
-      "slug": "c-heping-a6dc17b40daf",
-      "name": "大沽北路",
-      "submarket": "小白楼",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-06",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-06",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 36664,
-        "median_total_price": 1600000,
-        "min_unit_price": 36664,
-        "max_unit_price": 36664
-      }
-    },
-    {
       "id": "heping-275a8fe2850f",
       "slug": "c-heping-275a8fe2850f",
       "name": "清和南里",
@@ -8917,62 +9057,6 @@
         "median_total_price": 1930000,
         "min_unit_price": 36470,
         "max_unit_price": 36470
-      }
-    },
-    {
-      "id": "heping-d035ebc8c12a",
-      "slug": "c-heping-d035ebc8c12a",
-      "name": "泰华里",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 36239,
-        "median_total_price": 1850000,
-        "min_unit_price": 36239,
-        "max_unit_price": 36239
-      }
-    },
-    {
-      "id": "heping-6eed7c7520c8",
-      "slug": "c-heping-6eed7c7520c8",
-      "name": "香榭里",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-08",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-08",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 36232,
-        "median_total_price": 1100000,
-        "min_unit_price": 36232,
-        "max_unit_price": 36232
       }
     },
     {
@@ -9141,34 +9225,6 @@
         "median_total_price": 780000,
         "min_unit_price": 35780,
         "max_unit_price": 35780
-      }
-    },
-    {
-      "id": "heping-27b4e9043c69",
-      "slug": "c-heping-27b4e9043c69",
-      "name": "吉星北里",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-06",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-06",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 35698,
-        "median_total_price": 2130000,
-        "min_unit_price": 32501,
-        "max_unit_price": 38894
       }
     },
     {
@@ -9368,34 +9424,6 @@
       }
     },
     {
-      "id": "heping-f775b3cab6c3",
-      "slug": "c-heping-f775b3cab6c3",
-      "name": "大理道",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-09",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-09",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 35196,
-        "median_total_price": 3950000,
-        "min_unit_price": 35196,
-        "max_unit_price": 35196
-      }
-    },
-    {
       "id": "heping-97a924a4c4c4",
       "slug": "c-heping-97a924a4c4c4",
       "name": "有声里",
@@ -9477,6 +9505,34 @@
         "median_total_price": 2306000,
         "min_unit_price": 35104,
         "max_unit_price": 35104
+      }
+    },
+    {
+      "id": "heping-6eed7c7520c8",
+      "slug": "c-heping-6eed7c7520c8",
+      "name": "香榭里",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 35032,
+        "median_total_price": 1780000,
+        "min_unit_price": 35032,
+        "max_unit_price": 35032
       }
     },
     {
@@ -9872,34 +9928,6 @@
       }
     },
     {
-      "id": "heping-5dfd9c8d4ca6",
-      "slug": "c-heping-5dfd9c8d4ca6",
-      "name": "崇德里",
-      "submarket": "小白楼",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 33451,
-        "median_total_price": 850000,
-        "min_unit_price": 33451,
-        "max_unit_price": 33451
-      }
-    },
-    {
       "id": "heping-1e26d69beabb",
       "slug": "c-heping-1e26d69beabb",
       "name": "银达公寓",
@@ -9928,34 +9956,6 @@
       }
     },
     {
-      "id": "heping-488a6f3e1aa1",
-      "slug": "c-heping-488a6f3e1aa1",
-      "name": "卫华里",
-      "submarket": "小白楼",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 33304,
-        "median_total_price": 2002000,
-        "min_unit_price": 32761,
-        "max_unit_price": 33848
-      }
-    },
-    {
       "id": "heping-6d6967bb1810",
       "slug": "c-heping-6d6967bb1810",
       "name": "观云里",
@@ -9981,34 +9981,6 @@
         "median_total_price": 1648000,
         "min_unit_price": 33233,
         "max_unit_price": 33233
-      }
-    },
-    {
-      "id": "heping-65918b618c75",
-      "slug": "c-heping-65918b618c75",
-      "name": "新中里",
-      "submarket": "新兴街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-09",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-09",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 33107,
-        "median_total_price": 2098000,
-        "min_unit_price": 33107,
-        "max_unit_price": 33107
       }
     },
     {
@@ -10065,6 +10037,34 @@
         "median_total_price": 2457500,
         "min_unit_price": 32391,
         "max_unit_price": 33698
+      }
+    },
+    {
+      "id": "heping-9899fb26d5dd",
+      "slug": "c-heping-9899fb26d5dd",
+      "name": "佳怡公寓",
+      "submarket": "南营门街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 32968,
+        "median_total_price": 4930000,
+        "min_unit_price": 32968,
+        "max_unit_price": 32968
       }
     },
     {
@@ -10264,13 +10264,13 @@
       }
     },
     {
-      "id": "heping-fc92899b7058",
-      "slug": "c-heping-fc92899b7058",
-      "name": "保利金香槟",
-      "submarket": "南市",
+      "id": "heping-3d58fac9d742",
+      "slug": "c-heping-3d58fac9d742",
+      "name": "文化村",
+      "submarket": "南营门街",
       "property_use": "unknown",
       "latest": {
-        "month": "2026-10",
+        "month": "2026-11",
         "status": "insufficient_sample",
         "transaction_count": 1,
         "source_count": 1,
@@ -10282,13 +10282,13 @@
         "yoy_pct": null
       },
       "observation": {
-        "month": "2026-10",
+        "month": "2026-11",
         "transaction_count": 1,
         "source_count": 1,
-        "median_unit_price": 32650,
-        "median_total_price": 2564000,
-        "min_unit_price": 32650,
-        "max_unit_price": 32650
+        "median_unit_price": 32644,
+        "median_total_price": 1420000,
+        "min_unit_price": 32644,
+        "max_unit_price": 32644
       }
     },
     {
@@ -10684,6 +10684,34 @@
       }
     },
     {
+      "id": "heping-a6dc17b40daf",
+      "slug": "c-heping-a6dc17b40daf",
+      "name": "大沽北路",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 31391,
+        "median_total_price": 2230000,
+        "min_unit_price": 31391,
+        "max_unit_price": 31391
+      }
+    },
+    {
       "id": "heping-0f1f69243b93",
       "slug": "c-heping-0f1f69243b93",
       "name": "福安里",
@@ -11073,34 +11101,6 @@
         "median_total_price": 1978000,
         "min_unit_price": 30203,
         "max_unit_price": 30203
-      }
-    },
-    {
-      "id": "heping-e13783ed4acd",
-      "slug": "c-heping-e13783ed4acd",
-      "name": "诚基经贸中心",
-      "submarket": "体育馆街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "published",
-        "transaction_count": 3,
-        "source_count": 1,
-        "median_unit_price": 30118,
-        "median_total_price": 1505000,
-        "p25_unit_price": 27752,
-        "p75_unit_price": 31219,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 3,
-        "source_count": 1,
-        "median_unit_price": 30118,
-        "median_total_price": 1505000,
-        "min_unit_price": 25386,
-        "max_unit_price": 32320
       }
     },
     {
@@ -11524,6 +11524,34 @@
       }
     },
     {
+      "id": "heping-65918b618c75",
+      "slug": "c-heping-65918b618c75",
+      "name": "新中里",
+      "submarket": "新兴街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 28699,
+        "median_total_price": 805000,
+        "min_unit_price": 28699,
+        "max_unit_price": 28699
+      }
+    },
+    {
       "id": "heping-cbf10b4fdcde",
       "slug": "c-heping-cbf10b4fdcde",
       "name": "鸿记里",
@@ -11692,6 +11720,62 @@
       }
     },
     {
+      "id": "heping-d662769efbfe",
+      "slug": "c-heping-d662769efbfe",
+      "name": "解放北路",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 2,
+        "source_count": 1,
+        "median_unit_price": 27756,
+        "median_total_price": 1467500,
+        "min_unit_price": 25445,
+        "max_unit_price": 30067
+      }
+    },
+    {
+      "id": "heping-e13783ed4acd",
+      "slug": "c-heping-e13783ed4acd",
+      "name": "诚基经贸中心",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 4,
+        "source_count": 1,
+        "median_unit_price": 27752,
+        "median_total_price": 1492500,
+        "p25_unit_price": 20582,
+        "p75_unit_price": 30668,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 4,
+        "source_count": 1,
+        "median_unit_price": 27752,
+        "median_total_price": 1492500,
+        "min_unit_price": 6170,
+        "max_unit_price": 32320
+      }
+    },
+    {
       "id": "heping-5bf8d0b9e856",
       "slug": "c-heping-5bf8d0b9e856",
       "name": "新文化花园新典居",
@@ -11776,6 +11860,34 @@
       }
     },
     {
+      "id": "heping-488a6f3e1aa1",
+      "slug": "c-heping-488a6f3e1aa1",
+      "name": "卫华里",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 26964,
+        "median_total_price": 1510000,
+        "min_unit_price": 26964,
+        "max_unit_price": 26964
+      }
+    },
+    {
       "id": "heping-da9728bfab6c",
       "slug": "c-heping-da9728bfab6c",
       "name": "融创星河和平印",
@@ -11801,6 +11913,34 @@
         "median_total_price": 2030000,
         "min_unit_price": 26880,
         "max_unit_price": 26880
+      }
+    },
+    {
+      "id": "heping-871c758dc10b",
+      "slug": "c-heping-871c758dc10b",
+      "name": "河新里",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 26628,
+        "median_total_price": 1775000,
+        "min_unit_price": 26628,
+        "max_unit_price": 26628
       }
     },
     {
@@ -12028,62 +12168,6 @@
       }
     },
     {
-      "id": "heping-7f7344d899b3",
-      "slug": "c-heping-7f7344d899b3",
-      "name": "保善里",
-      "submarket": "小白楼",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-06",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-06",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 25458,
-        "median_total_price": 1210000,
-        "min_unit_price": 25458,
-        "max_unit_price": 25458
-      }
-    },
-    {
-      "id": "heping-d662769efbfe",
-      "slug": "c-heping-d662769efbfe",
-      "name": "解放北路",
-      "submarket": "小白楼",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 25445,
-        "median_total_price": 2260000,
-        "min_unit_price": 25445,
-        "max_unit_price": 25445
-      }
-    },
-    {
       "id": "heping-389afea5748a",
       "slug": "c-heping-389afea5748a",
       "name": "保疆里",
@@ -12221,34 +12305,6 @@
         "median_total_price": 951000,
         "min_unit_price": 23396,
         "max_unit_price": 25988
-      }
-    },
-    {
-      "id": "heping-b3a806340f47",
-      "slug": "c-heping-b3a806340f47",
-      "name": "天汇中心",
-      "submarket": "南市",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-11",
-        "status": "insufficient_sample",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-11",
-        "transaction_count": 2,
-        "source_count": 1,
-        "median_unit_price": 24542,
-        "median_total_price": 1193000,
-        "min_unit_price": 23243,
-        "max_unit_price": 25842
       }
     },
     {
@@ -12392,13 +12448,41 @@
       }
     },
     {
-      "id": "heping-5b2772124315",
-      "slug": "c-heping-5b2772124315",
-      "name": "开发里",
-      "submarket": "新兴街",
+      "id": "heping-b3a806340f47",
+      "slug": "c-heping-b3a806340f47",
+      "name": "天汇中心",
+      "submarket": "南市",
       "property_use": "unknown",
       "latest": {
-        "month": "2026-07",
+        "month": "2026-11",
+        "status": "published",
+        "transaction_count": 4,
+        "source_count": 1,
+        "median_unit_price": 23479,
+        "median_total_price": 1250000,
+        "p25_unit_price": 23140,
+        "p75_unit_price": 24247,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 4,
+        "source_count": 1,
+        "median_unit_price": 23479,
+        "median_total_price": 1250000,
+        "min_unit_price": 22831,
+        "max_unit_price": 25842
+      }
+    },
+    {
+      "id": "heping-fc92899b7058",
+      "slug": "c-heping-fc92899b7058",
+      "name": "保利金香槟",
+      "submarket": "南市",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
         "status": "insufficient_sample",
         "transaction_count": 1,
         "source_count": 1,
@@ -12410,13 +12494,41 @@
         "yoy_pct": null
       },
       "observation": {
-        "month": "2026-07",
+        "month": "2026-11",
         "transaction_count": 1,
         "source_count": 1,
-        "median_unit_price": 23193,
-        "median_total_price": 1155000,
-        "min_unit_price": 23193,
-        "max_unit_price": 23193
+        "median_unit_price": 23425,
+        "median_total_price": 1510000,
+        "min_unit_price": 23425,
+        "max_unit_price": 23425
+      }
+    },
+    {
+      "id": "heping-bfcdd880028c",
+      "slug": "c-heping-bfcdd880028c",
+      "name": "福泰温泉公寓",
+      "submarket": "体育馆街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 23152,
+        "median_total_price": 4000000,
+        "min_unit_price": 23152,
+        "max_unit_price": 23152
       }
     },
     {
@@ -12585,34 +12697,6 @@
         "median_total_price": 1325000,
         "min_unit_price": 22243,
         "max_unit_price": 47270
-      }
-    },
-    {
-      "id": "heping-9899fb26d5dd",
-      "slug": "c-heping-9899fb26d5dd",
-      "name": "佳怡公寓",
-      "submarket": "南营门街",
-      "property_use": "unknown",
-      "latest": {
-        "month": "2026-10",
-        "status": "insufficient_sample",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": null,
-        "median_total_price": null,
-        "p25_unit_price": null,
-        "p75_unit_price": null,
-        "mom_pct": null,
-        "yoy_pct": null
-      },
-      "observation": {
-        "month": "2026-10",
-        "transaction_count": 1,
-        "source_count": 1,
-        "median_unit_price": 22623,
-        "median_total_price": 1480000,
-        "min_unit_price": 22623,
-        "max_unit_price": 22623
       }
     },
     {
@@ -12868,6 +12952,34 @@
       }
     },
     {
+      "id": "heping-5b2772124315",
+      "slug": "c-heping-5b2772124315",
+      "name": "开发里",
+      "submarket": "新兴街",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 19308,
+        "median_total_price": 1255000,
+        "min_unit_price": 19308,
+        "max_unit_price": 19308
+      }
+    },
+    {
       "id": "heping-6fbcb6871d67",
       "slug": "c-heping-6fbcb6871d67",
       "name": "新春巷",
@@ -12921,6 +13033,34 @@
         "median_total_price": 1030000,
         "min_unit_price": 18559,
         "max_unit_price": 18559
+      }
+    },
+    {
+      "id": "heping-7f7344d899b3",
+      "slug": "c-heping-7f7344d899b3",
+      "name": "保善里",
+      "submarket": "小白楼",
+      "property_use": "unknown",
+      "latest": {
+        "month": "2026-11",
+        "status": "insufficient_sample",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": null,
+        "median_total_price": null,
+        "p25_unit_price": null,
+        "p75_unit_price": null,
+        "mom_pct": null,
+        "yoy_pct": null
+      },
+      "observation": {
+        "month": "2026-11",
+        "transaction_count": 1,
+        "source_count": 1,
+        "median_unit_price": 17987,
+        "median_total_price": 890000,
+        "min_unit_price": 17987,
+        "max_unit_price": 17987
       }
     },
     {
@@ -13130,11 +13270,11 @@
         "≥144㎡"
       ],
       "counts": [
-        1179,
-        330,
-        88,
+        1204,
+        337,
+        89,
         37,
-        49
+        51
       ]
     },
     "total_price": {
@@ -13146,10 +13286,10 @@
         "≥500万"
       ],
       "counts": [
-        413,
-        708,
-        345,
-        171,
+        422,
+        725,
+        351,
+        174,
         46
       ]
     }

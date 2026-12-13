@@ -12,7 +12,7 @@
     "property_use": "unknown"
   },
   "latest": {
-    "month": "2026-10",
+    "month": "2026-11",
     "status": "insufficient_sample",
     "transaction_count": 1,
     "source_count": 1,
@@ -24,13 +24,13 @@
     "yoy_pct": null
   },
   "observation": {
-    "month": "2026-10",
+    "month": "2026-11",
     "transaction_count": 1,
     "source_count": 1,
-    "median_unit_price": 12456,
-    "median_total_price": 1630000,
-    "min_unit_price": 12456,
-    "max_unit_price": 12456
+    "median_unit_price": 20159,
+    "median_total_price": 2430000,
+    "min_unit_price": 20159,
+    "max_unit_price": 20159
   },
   "series": [
     {
@@ -311,9 +311,9 @@
     },
     {
       "month": "2026-11",
-      "status": "no_data",
-      "transaction_count": 0,
-      "source_count": 0,
+      "status": "insufficient_sample",
+      "transaction_count": 1,
+      "source_count": 1,
       "median_unit_price": null,
       "median_total_price": null,
       "p25_unit_price": null,
@@ -335,7 +335,7 @@
         0,
         2,
         15,
-        14,
+        15,
         5
       ]
     },
@@ -350,13 +350,22 @@
       "counts": [
         0,
         8,
-        26,
+        27,
         2,
         0
       ]
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-13",
+      "layout": "2-1-1-1",
+      "area_sqm": 120.54,
+      "floor": "15/18",
+      "building_type": "小高层",
+      "total_price_yuan": 2430000,
+      "unit_price_yuan": 20159
+    },
     {
       "deal_date": "2026-10-19",
       "layout": "3-2-1-2",

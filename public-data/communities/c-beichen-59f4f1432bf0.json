@@ -13,24 +13,24 @@
   },
   "latest": {
     "month": "2026-11",
-    "status": "insufficient_sample",
-    "transaction_count": 2,
+    "status": "published",
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": null,
-    "median_total_price": null,
-    "p25_unit_price": null,
-    "p75_unit_price": null,
+    "median_unit_price": 5489,
+    "median_total_price": 350000,
+    "p25_unit_price": 5458,
+    "p75_unit_price": 5855,
     "mom_pct": null,
     "yoy_pct": null
   },
   "observation": {
     "month": "2026-11",
-    "transaction_count": 2,
+    "transaction_count": 3,
     "source_count": 1,
-    "median_unit_price": 5458,
-    "median_total_price": 349000,
+    "median_unit_price": 5489,
+    "median_total_price": 350000,
     "min_unit_price": 5426,
-    "max_unit_price": 5489
+    "max_unit_price": 6221
   },
   "series": [
     {
@@ -311,13 +311,13 @@
     },
     {
       "month": "2026-11",
-      "status": "insufficient_sample",
-      "transaction_count": 2,
+      "status": "published",
+      "transaction_count": 3,
       "source_count": 1,
-      "median_unit_price": null,
-      "median_total_price": null,
-      "p25_unit_price": null,
-      "p75_unit_price": null,
+      "median_unit_price": 5489,
+      "median_total_price": 350000,
+      "p25_unit_price": 5458,
+      "p75_unit_price": 5855,
       "mom_pct": null,
       "yoy_pct": null
     }
@@ -333,7 +333,7 @@
       ],
       "counts": [
         0,
-        24,
+        25,
         1,
         0,
         0
@@ -348,7 +348,7 @@
         "≥500万"
       ],
       "counts": [
-        25,
+        26,
         0,
         0,
         0,
@@ -357,6 +357,15 @@
     }
   },
   "transactions": [
+    {
+      "deal_date": "2026-11-12",
+      "layout": "2-1-1-1",
+      "area_sqm": 81.98,
+      "floor": "12/27",
+      "building_type": "大高层",
+      "total_price_yuan": 510000,
+      "unit_price_yuan": 6221
+    },
     {
       "deal_date": "2026-11-04",
       "layout": "1-1-1-1",
